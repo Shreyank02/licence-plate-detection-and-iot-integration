@@ -22,7 +22,9 @@ def check_plate_in_database(plate_number):
         exists = cursor.fetchone()[0]
 
         cursor.close()
-        conn.close()
+        
+# conn.close()
+
 
         return exists
 
